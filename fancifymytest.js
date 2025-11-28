@@ -16,7 +16,6 @@ function boringBetty() {
 }
 
 function moo(){
-    // Capitalize ScaleText text area
     let textArea = document.getElementById("ScaleText").value
     let upperText = textArea.toUpperCase();
     let mooText = upperText.split('.').join('-Moo. ');
